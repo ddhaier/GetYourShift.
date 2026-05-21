@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body onload="protectAdminPage(); loadAdminDashboard();">
+<header class="navbar admin-navbar">
+<a href="../admin/dashboard.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="#adminOverview">Overview</a>
+<a href="#adminCalendar">Calendar</a>
+<a href="#adminAccounts">Accounts</a>
+<a href="#adminApplications">Applications</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+</header>
+<section class="dashboard-hero" id="adminOverview">
+<div>
+<div class="small-tag">MAIN ADMIN ACCOUNT</div>
+<h1>GetYourShift <span>Admin.</span></h1>
+<p>Private dashboard to monitor registrations, live vacancies, confirmed interest, companies, workers, calendar activity, and platform metrics.</p>
+</div>
+<div class="dashboard-status-card">
+<span class="live-dot"></span>
+<h3>Private Admin Area</h3>
+<p>This page is separate from the public website and is not linked from the user navigation.</p>
+</div>
+</section>
+<section class="dashboard-metrics admin-metrics">
+<div class="metric-card"><p>Available Shifts</p><h2 id="adminShiftCount">0</h2><span>Open vacancies</span></div>
+<div class="metric-card"><p>Workers Registered</p><h2 id="adminWorkerCount">0</h2><span>Worker accounts</span></div>
+<div class="metric-card"><p>Companies Registered</p><h2 id="adminCompanyCount">0</h2><span>Company accounts</span></div>
+<div class="metric-card"><p>Applications</p><h2 id="adminApplicationCount">0</h2><span>Confirmed interest</span></div>
+<div class="metric-card"><p>Average Pay</p><h2 id="adminAveragePay">€0</h2><span>Per hour</span></div>
+<div class="metric-card"><p>Live Locations</p><h2 id="adminLocationCount">0</h2><span>Dublin areas</span></div>
+</section>
+<section class="dashboard-main-grid admin-dashboard-grid">
+<div class="dashboard-panel large-panel" id="adminCalendar">
+<div class="panel-header"><div><h2>Shift Calendar</h2><p>Upcoming shifts grouped from current platform vacancies.</p></div></div>
+<div class="admin-calendar-grid" id="adminCalendarBox"></div>
+</div>
+<div class="dashboard-panel">
+<div class="panel-header"><div><h2>Platform Metrics</h2><p>Quick operational view.</p></div></div>
+<div class="admin-progress-list">
+<div><span>Worker Coverage</span><strong id="adminWorkerCoverage">0%</strong><div class="progress-track"><div id="adminWorkerCoverageBar"></div></div></div>
+<div><span>Company Activity</span><strong id="adminCompanyActivity">0%</strong><div class="progress-track"><div id="adminCompanyActivityBar"></div></div></div>
+<div><span>Application Demand</span><strong id="adminApplicationDemand">0%</strong><div class="progress-track"><div id="adminApplicationDemandBar"></div></div></div>
+</div>
+</div>
+<div class="dashboard-panel large-panel" id="adminAccounts">
+<div class="panel-header"><div><h2>Registered Accounts</h2><p>Every new worker or company registration appears here.</p></div></div>
+<div class="activity-list" id="adminRecordsBox"></div>
+</div>
+<div class="dashboard-panel" id="adminApplications">
+<div class="panel-header"><div><h2>Confirmed Interest</h2><p>Workers who confirmed interest in shifts.</p></div></div>
+<div class="activity-list" id="adminApplicationsBox"></div>
+</div>
+</section>
+<script src="../shared/app.js"></script>
+<script src="./admin.js"></script>
+</body>
+</html>

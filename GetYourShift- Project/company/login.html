@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Company Login - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../public/index.html">Home</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+    <a href="../company/post-shift.html">Post Shift</a>
+  </nav>
+</header>
+
+<main class="demo-page">
+  <div class="demo-shell">
+    <section class="demo-hero">
+      <span class="company-pill">COMPANY LOGIN</span>
+      <h1>Access your company portal.</h1>
+      <p>
+        Log in to review worker applications, accept or decline candidates and manage your live shifts.
+      </p>
+    </section>
+
+    <form class="demo-form" onsubmit="handleCompanyLogin(event)">
+      <h2>Company access</h2>
+      <p class="form-intro">
+        Use the same company email you used when creating the shift.
+      </p>
+
+      <div class="form-grid">
+        <label>
+          Company email
+          <input id="companyLoginEmail" type="email" placeholder="Example: hiring@company.ie" required>
+        </label>
+
+        <label>
+          Password
+          <input id="companyLoginPassword" type="password" placeholder="Enter your password" required>
+        </label>
+      </div>
+
+      <button type="submit">Login to company portal</button>
+
+      <p class="form-intro">
+        New company? <a href="../company/register.html">Create your company profile</a>
+      </p>
+    </form>
+  </div>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

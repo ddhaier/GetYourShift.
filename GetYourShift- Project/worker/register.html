@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Worker Registration | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body>
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../public/index.html">Home</a>
+<a href="../worker/login.html">Worker Login</a>
+<a href="../company/index.html">Companies</a>
+</nav>
+</header>
+
+<section class="auth-section">
+
+<div class="auth-card">
+
+<h1>Worker Registration</h1>
+<p>Create your worker profile and start applying for shifts across Dublin.</p>
+
+<input type="text" id="workerName" placeholder="Full Name">
+<input type="email" id="workerEmail" placeholder="Email Address">
+<input type="password" id="workerPassword" placeholder="Create Password">
+<input type="password" id="workerConfirmPassword" placeholder="Confirm Password">
+<input type="text" id="workerSkills" placeholder="Skills">
+
+<button onclick="registerWorker()">
+Create Worker Account
+</button>
+
+<p class="auth-bottom-text">
+Already have a worker account?
+<a href="../worker/login.html">Login here</a>
+</p>
+
+</div>
+
+</section>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

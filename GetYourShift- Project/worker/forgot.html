@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Worker Password Recovery | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body>
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../public/index.html">Home</a>
+<a href="../worker/login.html">Worker Login</a>
+</nav>
+</header>
+
+<section class="auth-section">
+
+<div class="auth-card">
+
+<h1>Reset Worker Password</h1>
+<p>Enter your registered email. We will send a verification code to confirm your account.</p>
+
+<input type="email" id="workerRecoveryEmail" placeholder="Email Address">
+
+<button onclick="sendWorkerRecoveryCode()">
+Send Verification Code
+</button>
+
+<a href="../worker/login.html" class="auth-link">
+Back to Worker Login
+</a>
+
+</div>
+
+</section>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

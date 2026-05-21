@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Dashboard | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body onload="protectCompanyPage();">
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../company/post-shift-old.html">Post Shift</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+</header>
+
+<section class="dashboard-hero">
+
+<div>
+<div class="small-tag">COMPANY DASHBOARD</div>
+
+<h1>
+Employer Shift
+<span>Management.</span>
+</h1>
+
+<p>
+Publish shifts, manage hiring activity, and connect with available workers.
+</p>
+</div>
+
+<div class="dashboard-status-card">
+<span class="live-dot"></span>
+<h3>Company Access Active</h3>
+<p>You are logged in as an employer.</p>
+</div>
+
+</section>
+
+<section class="dashboard-metrics">
+
+<div class="metric-card">
+<p>Published Shifts</p>
+<h2>Active</h2>
+<span>Company dashboard</span>
+</div>
+
+<div class="metric-card">
+<p>Worker Applications</p>
+<h2>Live</h2>
+<span>Shift responses</span>
+</div>
+
+<div class="metric-card">
+<p>Average Fill Speed</p>
+<h2>Fast</h2>
+<span>Centralised posting</span>
+</div>
+
+</section>
+
+<section class="dashboard-main-grid">
+
+<div class="dashboard-panel">
+<h2>Employer Actions</h2>
+
+<div class="quick-actions">
+<a href="../company/post-shift-old.html">📦 Post New Shift</a>
+<a href="../public/dashboard.html">📊 Platform Dashboard</a>
+<a href="../public/contact.html">📞 Contact Support</a>
+<a href="#" onclick="logout()">🚪 Logout</a>
+</div>
+</div>
+
+<div class="dashboard-panel">
+<h2>Employer Flow</h2>
+
+<div class="steps-list">
+<div class="step done"><strong>1</strong><p>Create company profile</p></div>
+<div class="step done"><strong>2</strong><p>Request employer access</p></div>
+<div class="step"><strong>3</strong><p>Publish shifts</p></div>
+<div class="step"><strong>4</strong><p>Track applications</p></div>
+</div>
+</div>
+
+</section>
+
+<footer>
+<h3>GetYourShift.</h3>
+<p>Dublin's modern shift management platform.</p>
+</footer>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

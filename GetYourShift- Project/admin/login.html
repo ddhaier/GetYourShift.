@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="admin-private-body">
+<section class="auth-section admin-private-login">
+<div class="auth-card">
+<a href="../public/index.html" class="logo admin-login-logo">GetYourShift<span>.</span></a>
+<h1>Admin Login</h1>
+<p>Private access for the main GetYourShift account.</p>
+<input type="email" id="adminLoginEmail" placeholder="Email Address">
+<input type="password" id="adminLoginPassword" placeholder="Password">
+<button onclick="loginAdmin()">Login as Admin</button>
+<p class="auth-bottom-text">Private internal page. Not displayed on the public website.</p>
+</div>
+</section>
+<script src="../shared/app.js"></script>
+<script src="./admin.js"></script>
+</body>
+</html>

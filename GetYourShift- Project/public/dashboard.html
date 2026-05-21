@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <a href="../public/index.html" class="logo">
+    GetYourShift<span>.</span>
+  </a>
+
+  <nav>
+    <a href="../public/index.html">Home</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+    <a href="../worker/login.html">Workers</a>
+    <a href="../company/index.html">Companies</a>
+    <a href="../public/contact.html">Contact</a>
+  </nav>
+
+</header>
+
+<section class="dashboard-hero">
+
+  <div>
+    <div class="small-tag">PLATFORM DASHBOARD</div>
+
+    <h1>
+      Workforce Operations
+      <span>At A Glance.</span>
+    </h1>
+
+    <p>
+      Monitor worker onboarding, employer activity, shift availability,
+      and Dublin labour market signals from one central control panel.
+    </p>
+  </div>
+
+  <div class="dashboard-status-card">
+    <span class="live-dot"></span>
+    <h3>System Status</h3>
+    <p>All platform services are running normally.</p>
+  </div>
+
+</section>
+
+<section class="dashboard-metrics">
+
+  <div class="metric-card">
+    <p>Active Shifts</p>
+    <h2 id="metricShifts">50</h2>
+    <span>Across Dublin</span>
+  </div>
+
+  <div class="metric-card">
+    <p>Workers Registered</p>
+    <h2 id="metricWorkers">0</h2>
+    <span>Local storage records</span>
+  </div>
+
+  <div class="metric-card">
+    <p>Companies Registered</p>
+    <h2 id="metricCompanies">0</h2>
+    <span>Employer onboarding</span>
+  </div>
+
+  <div class="metric-card">
+    <p>Average Pay Rate</p>
+    <h2>€16.80</h2>
+    <span>Per hour estimate</span>
+  </div>
+
+</section>
+
+<section class="dashboard-main-grid">
+
+  <div class="dashboard-panel large-panel">
+
+    <div class="panel-header">
+      <div>
+        <h2>Recent Platform Activity</h2>
+        <p>Latest actions across workers, companies, and shifts.</p>
+      </div>
+
+      <a href="../public/shifts.html">View Shifts →</a>
+    </div>
+
+    <div class="activity-list">
+
+      <div class="activity-item">
+        <div class="activity-icon">👷</div>
+        <div>
+          <h4>New worker profile submitted</h4>
+          <p>A worker completed onboarding and is ready to apply.</p>
+        </div>
+        <span>2 min ago</span>
+      </div>
+
+      <div class="activity-item">
+        <div class="activity-icon">🏢</div>
+        <div>
+          <h4>Employer access requested</h4>
+          <p>A Dublin company submitted business details for approval.</p>
+        </div>
+        <span>12 min ago</span>
+      </div>
+
+      <div class="activity-item">
+        <div class="activity-icon">📦</div>
+        <div>
+          <h4>New shift added</h4>
+          <p>Hospitality shift posted in Dublin City.</p>
+        </div>
+        <span>25 min ago</span>
+      </div>
+
+      <div class="activity-item">
+        <div class="activity-icon">🔔</div>
+        <div>
+          <h4>Notification sent</h4>
+          <p>Workers matching retail skills were notified.</p>
+        </div>
+        <span>41 min ago</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="dashboard-panel">
+
+    <h2>Quick Actions</h2>
+
+    <div class="quick-actions">
+
+      <a href="../worker/login.html">
+        👷 Register Worker
+      </a>
+
+      <a href="../company/index.html">
+        🏢 Register Company
+      </a>
+
+      <a href="../public/shifts.html">
+        🔍 Browse Shifts
+      </a>
+
+      <a href="../public/contact.html">
+        📞 Contact Support
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="dashboard-main-grid">
+
+  <div class="dashboard-panel">
+
+    <h2>Worker Onboarding Steps</h2>
+
+    <div class="steps-list">
+
+      <div class="step done">
+        <strong>1</strong>
+        <p>Create worker profile</p>
+      </div>
+
+      <div class="step done">
+        <strong>2</strong>
+        <p>Add skills and availability</p>
+      </div>
+
+      <div class="step">
+        <strong>3</strong>
+        <p>Apply for available shifts</p>
+      </div>
+
+      <div class="step">
+        <strong>4</strong>
+        <p>Receive confirmation</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="dashboard-panel">
+
+    <h2>Employer Onboarding Steps</h2>
+
+    <div class="steps-list">
+
+      <div class="step done">
+        <strong>1</strong>
+        <p>Submit company information</p>
+      </div>
+
+      <div class="step done">
+        <strong>2</strong>
+        <p>Complete verification</p>
+      </div>
+
+      <div class="step">
+        <strong>3</strong>
+        <p>Publish shifts</p>
+      </div>
+
+      <div class="step">
+        <strong>4</strong>
+        <p>Track applications</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="dashboard-insights">
+
+  <div class="dashboard-panel market-panel">
+
+    <div class="panel-header">
+      <div>
+        <h2>Dublin Labour Market Insights</h2>
+        <p>Useful context for workers, employers, and agencies.</p>
+      </div>
+    </div>
+
+    <div class="insight-grid">
+
+      <div class="insight-card">
+        <h3>Low unemployment environment</h3>
+        <p>
+          Ireland's seasonally adjusted unemployment rate was 4.7% in March 2026,
+          showing a relatively tight labour market.
+        </p>
+      </div>
+
+      <div class="insight-card">
+        <h3>Flexible work remains valuable</h3>
+        <p>
+          Temporary recruitment continues to support workforce flexibility,
+          especially when employers need fast coverage.
+        </p>
+      </div>
+
+      <div class="insight-card">
+        <h3>Dublin remains competitive</h3>
+        <p>
+          Dublin's job market remains competitive, with ongoing demand across
+          services, healthcare, construction, and professional roles.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <h3>GetYourShift.</h3>
+
+  <p>Dublin's modern shift management platform.</p>
+
+</footer>
+
+<script src="../shared/app.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shift Details - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body onload="loadShiftDetails()">
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../public/index.html">Home</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+    <a href="../public/workers.html">Workers</a>
+    <a href="../public/companies.html">Companies</a>
+  </nav>
+</header>
+
+<main class="shift-details-page">
+  <section class="shift-details-card">
+    <span class="live-badge">LIVE SHIFT</span>
+
+    <h1 id="shiftTitle">Shift Details</h1>
+    <p class="shift-subtitle">
+      <span id="shiftCompany"></span> · <span id="shiftLocation"></span>
+    </p>
+
+    <div id="companyTrustBox"></div>
+
+    <div class="details-grid">
+      <div class="detail-box">
+        <strong>Sector</strong>
+        <p id="shiftSector"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Shift Time</strong>
+        <p id="shiftTime"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Pay Rate</strong>
+        <p id="shiftPay"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Shift Length</strong>
+        <p id="shiftHours"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Address</strong>
+        <p id="shiftAddress"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>About this shift</strong>
+        <p id="shiftDescription"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Requirements</strong>
+        <p id="shiftRequirements"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Distance and route</strong>
+        <p>Open Maps to calculate the route from your current location to this workplace.</p>
+      </div>
+    </div>
+
+  <div class="shift-buttons">
+  <button class="primary-btn" id="mapsButton">Open route on Maps</button>
+
+    <a href="./register.html" class="secondary-btn" id="applyNowButton">
+      Apply now
+    </a>
+
+  <button class="secondary-btn" id="confirmInterestButton">
+    Confirm Interest
+  </button>
+</div>
+  </section>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

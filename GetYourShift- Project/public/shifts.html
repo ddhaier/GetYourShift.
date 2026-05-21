@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Find Shifts | GetYourShift</title>
+
+<link rel="stylesheet" href="../assets/css/main.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<a href="../public/index.html" class="logo">
+GetYourShift<span>.</span>
+</a>
+
+<nav>
+
+<a href="../public/index.html">Home</a>
+<a href="../public/shifts.html">Find Shifts</a>
+<a href="../worker/login.html">For Workers</a>
+<a href="../company/index.html">For Companies</a>
+<a href="../public/dashboard.html">Dashboard</a>
+
+</nav>
+
+</header>
+
+<section class="jobs-hero">
+
+<div>
+
+<div class="small-tag">
+LIVE SHIFT MARKETPLACE
+</div>
+
+<h1>
+Find Your Next
+<span>Shift.</span>
+</h1>
+
+<p>
+Browse hospitality, retail, warehouse, and temporary jobs
+across Dublin in real time.
+</p>
+
+<div class="search-bar">
+
+<input id="jobSearch" type="text" placeholder="Job title or keyword">
+
+<select id="locationFilter">
+
+<option>All Dublin</option>
+<option>Dublin City</option>
+<option>Tallaght</option>
+<option>Dundrum</option>
+<option>Sandyford</option>
+
+</select>
+
+<button id="searchButton" type="button">
+Search
+</button>
+
+</div>
+
+<div class="filter-tags">
+
+<span>All</span>
+<span>Dublin City</span>
+<span>Hospitality</span>
+<span>Retail</span>
+<span>Warehouse</span>
+
+</div>
+
+</div>
+
+<div class="live-card floating">
+
+<div class="live-top">
+
+<h3>Available Now</h3>
+
+<div class="live-dot"></div>
+
+</div>
+
+<div id="liveJobs"></div>
+
+</div>
+
+</section>
+
+<section class="section-title">
+
+<h2>Available Shifts</h2>
+
+<p>
+Updated in real time across Dublin.
+</p>
+
+</section>
+
+<section class="jobs-grid" id="jobsGrid">
+
+<!-- JS INJECTS JOBS -->
+
+</section>
+
+<div class="pagination">
+
+<button id="prevBtn">
+← Previous
+</button>
+
+<button id="nextBtn">
+Next →
+</button>
+
+</div>
+
+<footer>
+
+<h3>GetYourShift.</h3>
+
+<p>
+Dublin's modern shift management platform.
+</p>
+
+</footer>
+
+<script src="../shared/app.js"></script>
+
+</body>
+
+</html>

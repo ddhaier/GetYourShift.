@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Registration | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body>
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../public/index.html">Home</a>
+<a href="../company/index.html">Company Login</a>
+<a href="../worker/login.html">Workers</a>
+</nav>
+</header>
+
+<section class="auth-section">
+
+<div class="auth-card">
+
+<h1>Employer Registration</h1>
+<p>Register your company and request employer access.</p>
+
+<input type="text" id="companyName" placeholder="Company Name">
+<input type="email" id="companyEmail" placeholder="Email Address">
+<input type="password" id="companyPassword" placeholder="Create Password">
+<input type="password" id="companyConfirmPassword" placeholder="Confirm Password">
+<input type="text" id="companyLocation" placeholder="Location">
+<input type="text" id="companyIndustry" placeholder="Industry">
+
+<button onclick="registerCompany()">
+Create Company Account
+</button>
+
+<p class="auth-bottom-text">
+Already have a company account?
+<a href="../company/index.html">Login here</a>
+</p>
+
+</div>
+
+</section>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

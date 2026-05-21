@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Company Statement - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body onload="loadCompanyStatement()">
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../company/applications.html">Company Review</a>
+    <a href="../public/index.html">Home</a>
+  </nav>
+</header>
+
+<main class="workflow-page">
+  <section class="workflow-hero">
+    <span class="live-badge review">COMPANY STATEMENT</span>
+    <h1>Worker hours and amount due.</h1>
+    <p>Every completed shift is recorded for company review and Thursday payment processing.</p>
+
+    <div class="workflow-metrics">
+      <div>
+        <strong id="companyTotalDue">€0.00</strong>
+        <span>Total amount due</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="workflow-panel full">
+    <h2>Payment statement</h2>
+    <div class="statement-wrap">
+      <table class="statement-table">
+        <thead>
+          <tr>
+            <th>Position</th>
+            <th>Day</th>
+            <th>Name</th>
+            <th>Hourly rate</th>
+            <th>Total hours worked</th>
+            <th>Amount due</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="companyStatementBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply for Shift | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body onload="protectWorkerPage(); loadApplyPage();">
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../worker/dashboard-old.html">Worker Dashboard</a>
+<a href="../public/shifts.html">Find Shifts</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+</header>
+
+<section class="form-section">
+
+<div class="form-card">
+
+<h1>Confirm Application</h1>
+<p>Please review the shift details before confirming your application.</p>
+
+<div id="applyJobBox"></div>
+
+<button onclick="confirmApplication()">
+Confirm Application
+</button>
+
+</div>
+
+</section>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

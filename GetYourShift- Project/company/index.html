@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Login | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body>
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../public/index.html">Home</a>
+<a href="../public/shifts.html">Find Shifts</a>
+<a href="../worker/login.html">Workers</a>
+</nav>
+</header>
+
+<section class="auth-section">
+
+<div class="auth-card">
+
+<h1>Employer Login</h1>
+<p>Login as a company to publish and manage shifts.</p>
+
+<input type="email" id="companyLoginEmail" placeholder="Email Address">
+<input type="password" id="companyLoginPassword" placeholder="Password">
+
+<button onclick="loginCompany()">
+Login as Company
+</button>
+
+<a href="../company/forgot.html" class="auth-link">
+Forgot your password?
+</a>
+
+<p class="auth-bottom-text">
+Not an employer yet?
+<a href="../company/register.html">Register now</a>
+</p>
+
+</div>
+
+</section>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

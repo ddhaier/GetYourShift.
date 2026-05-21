@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Application Under Review - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body onload="loadShiftConfirmation()">
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../public/index.html">Home</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+    <a href="../worker/dashboard.html">Worker Hub</a>
+    <a href="../company/applications.html">Company Review</a>
+  </nav>
+</header>
+
+<main class="shift-details-page">
+  <section class="shift-details-card confirmation-card">
+    <span class="live-badge review">UNDER REVIEW</span>
+
+    <h1>Your application was sent to the company.</h1>
+
+    <p class="shift-subtitle" id="companyReviewNote">
+      The company will review your profile, reputation and availability before confirming.
+    </p>
+
+    <div class="details-grid">
+      <div class="detail-box">
+        <strong>Shift</strong>
+        <p id="confirmedTitle"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Company</strong>
+        <p id="confirmedCompany"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Location</strong>
+        <p id="confirmedLocation"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Time</strong>
+        <p id="confirmedTime"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>Status</strong>
+        <p id="confirmedStatus"></p>
+      </div>
+
+      <div class="detail-box">
+        <strong>What happens next?</strong>
+        <p>If accepted, this shift will appear in your Worker Hub with a reminder, Clock In and Clock Out tools.</p>
+      </div>
+    </div>
+
+    <div class="shift-buttons">
+      <a class="primary-btn" href="../worker/dashboard.html">Open Worker Hub</a>
+      <a class="secondary-btn" href="../public/shifts.html">View more shifts</a>
+    </div>
+  </section>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

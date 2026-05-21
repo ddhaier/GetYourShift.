@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Worker Hub - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body onload="loadWorkerHub()">
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../public/index.html">Home</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+    <a href="../worker/earnings.html">Earnings</a>
+  </nav>
+</header>
+
+<main class="workflow-page">
+  <section class="workflow-hero">
+    <span class="live-badge accepted">WORKER HUB</span>
+    <h1>Welcome back, <span id="workerProfileName">Worker</span>.</h1>
+    <p>Your applications, accepted shifts, reminders, clock tools and earnings are managed here.</p>
+
+    <div class="workflow-metrics">
+      <div>
+        <strong id="workerReputation">94%</strong>
+        <span>Reputation score</span>
+      </div>
+      <div>
+        <strong id="workerCompleted">18</strong>
+        <span>Completed shifts</span>
+      </div>
+      <div>
+        <strong id="monthPaid">€0.00</strong>
+        <span>This month</span>
+      </div>
+      <div>
+        <strong id="nextPayment">Thursday</strong>
+        <span>Next payment</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="workflow-panel full" style="margin-bottom:24px;"><h2>Worker notifications</h2><div id="workerNotifications"></div></section>
+
+  <section class="workflow-grid">
+    <div class="workflow-panel">
+      <h2>Applications under review</h2>
+      <div id="pendingApplications"></div>
+    </div>
+
+    <div class="workflow-panel">
+      <h2>Accepted shift reminders</h2>
+      <div id="approvedShifts"></div>
+    </div>
+  </section>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

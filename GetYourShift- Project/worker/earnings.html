@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Worker Earnings - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body onload="loadWorkerStatement()">
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../worker/dashboard.html">Worker Hub</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+  </nav>
+</header>
+
+<main class="workflow-page">
+  <section class="workflow-hero">
+    <span class="live-badge accepted">EARNINGS</span>
+    <h1>Your weekly hours and monthly payments.</h1>
+    <p>Payments are scheduled every Thursday for completed and approved shifts.</p>
+
+    <div class="workflow-metrics">
+      <div>
+        <strong id="weekHours">0</strong>
+        <span>Hours this week</span>
+      </div>
+      <div>
+        <strong id="monthReceived">€0.00</strong>
+        <span>Received this month</span>
+      </div>
+      <div>
+        <strong id="monthDue">€0.00</strong>
+        <span>Due this month</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="workflow-panel full">
+    <h2>Worker statement</h2>
+    <div class="statement-wrap">
+      <table class="statement-table">
+        <thead>
+          <tr>
+            <th>Position</th>
+            <th>Day</th>
+            <th>Company</th>
+            <th>Hourly rate</th>
+            <th>Total hours</th>
+            <th>Amount due</th>
+            <th>Payment</th>
+          </tr>
+        </thead>
+        <tbody id="workerStatementBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>

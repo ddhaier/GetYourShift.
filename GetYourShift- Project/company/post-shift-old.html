@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post Shift | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body onload="protectCompanyPage();">
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../company/dashboard.html">Company Dashboard</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+</header>
+
+<section class="form-section">
+
+<div class="form-card">
+
+<h1>Post a New Shift</h1>
+<p>Create a shift that workers can view and apply for.</p>
+
+<input type="text" id="shiftTitle" placeholder="Shift Title">
+<input type="text" id="shiftLocation" placeholder="Location">
+<input type="text" id="shiftAddress" placeholder="Full Dublin address for Google Maps route">
+<input type="number" id="shiftPay" placeholder="Pay per hour" step="0.01" min="0">
+<input type="date" id="shiftDate">
+<input type="time" id="shiftStart">
+<input type="time" id="shiftEnd">
+<input type="number" id="shiftHours" placeholder="Total hours" readonly>
+
+<button onclick="postShift()">
+Publish Shift
+</button>
+
+</div>
+
+</section>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!-- INDEX.HTML COMPLETO -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GetYourShift Dublin</title>
+
+<link rel="stylesheet" href="../assets/css/main.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <a href="../public/index.html" class="logo">
+    GetYourShift<span>.</span>
+  </a>
+
+  <nav>
+
+    <a href="../public/index.html">Home</a>
+
+    <a href="#jobs-section">Find Shifts</a>
+
+    <a href="../worker/login.html">Workers</a>
+
+    <a href="../company/index.html">Companies</a>
+
+    <a href="../public/dashboard.html">Dashboard</a>
+
+
+  </nav>
+
+  <div class="nav-buttons">
+
+    <a href="../worker/login.html">
+      <button class="btn-outline">
+        Worker 
+      </button>
+    </a>
+
+    <a href="../company/index.html">
+      <button class="btn-primary">
+        Employer 
+      </button>
+    </a>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="hero-left">
+
+    <div class="badge">
+      ⚡ Dublin's #1 Shift Platform
+    </div>
+
+    <h1>
+      Find Your Next
+      <span>Shift in Dublin</span>
+      In Seconds.
+    </h1>
+
+    <p>
+      One platform for workers, agencies, and employers.
+      No more WhatsApp groups. No more missed shifts.
+    </p>
+
+    <div class="hero-buttons">
+
+      <a href="#jobs-section">
+        <button class="btn-primary big-btn">
+          Find a Shift →
+        </button>
+      </a>
+
+      <a href="../company/index.html">
+        <button class="btn-glass big-btn">
+          Post a Shift
+        </button>
+      </a>
+
+    </div>
+
+    <div class="stats">
+
+      <div class="stat-card">
+        <h2>500+</h2>
+        <p>Active Shifts</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>120+</h2>
+        <p>Employers</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>2,000+</h2>
+        <p>Workers</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="hero-right">
+
+    <div class="live-card floating">
+
+      <div class="live-top">
+
+        <h3>🔥 Live Shifts</h3>
+
+        <span class="live-dot"></span>
+
+      </div>
+
+      <div id="liveJobs"></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about-platform">
+
+  <div class="about-content">
+
+    <div class="small-tag">
+      ABOUT THE PLATFORM
+    </div>
+
+    <h2>
+      One Centralised Platform
+      For Dublin Temporary Work.
+    </h2>
+
+    <p>
+      GetYourShift Dublin was designed to solve the fragmented shift-sharing problem across Dublin.
+      Instead of workers checking multiple WhatsApp groups, agency apps, and websites,
+      all available shifts can now be viewed, managed, and accepted in one place.
+    </p>
+
+    <div class="about-grid">
+
+      <div class="about-box">
+        ⚡ Faster Shift Allocation
+      </div>
+
+      <div class="about-box">
+        🔔 Real-Time Notifications
+      </div>
+
+      <div class="about-box">
+        👷 Simplified Worker Experience
+      </div>
+
+      <div class="about-box">
+        🏢 Centralised Employer Access
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- JOBS -->
+
+<section class="section-title" id="jobs-section">
+
+  <h2>Available Shifts</h2>
+
+  <p>Updated live across Dublin</p>
+
+</section>
+
+<section class="jobs-grid" id="jobs"></section>
+
+<div class="pagination">
+
+  <button id="prevBtn">
+    ← Previous
+  </button>
+
+  <button id="nextBtn">
+    Next →
+  </button>
+
+</div>
+
+<!-- PROFESSIONAL LINKS -->
+<section class="professional-links">
+
+  <div class="links-column">
+    <div class="footer-icon">🏢</div>
+    <h3>Company</h3>
+    <a href="../public/about.html">› About Us</a>
+    <a href="../public/careers.html">› Careers</a>
+    <a href="../public/newsroom.html">› Newsroom</a>
+    <a href="../public/press.html">› Press</a>
+    <a href="../public/contact.html">› Contact</a>
+  </div>
+
+  <div class="links-column">
+    <div class="footer-icon">🎧</div>
+    <h3>Support</h3>
+    <a href="../public/help.html">› Help Centre</a>
+    <a href="../public/faq.html">› FAQs</a>
+    <a href="../public/privacy.html">› Privacy Policy</a>
+    <a href="../public/terms.html">› Terms of Service</a>
+    <a href="../public/safety.html">› Trust & Safety</a>
+  </div>
+
+  <div class="links-column">
+    <div class="footer-icon">🔔</div>
+    <h3>Platform</h3>
+    <a href="../public/shifts.html">› Find Shifts</a>
+    <a href="../worker/login.html">› Workers</a>
+    <a href="../company/index.html">› Employers</a>
+    <a href="../public/dashboard.html">› Dashboard</a>
+    <a href="../worker/notifications.html">› Notifications</a>
+  </div>
+
+  <div class="links-column contact-column">
+    <div class="footer-icon">✉️</div>
+    <h3>Contact Us</h3>
+
+    <p>✉️ support@getyourshift.ie</p>
+    <p>📍 Dublin, Ireland</p>
+    <p>📞 +353 01 999 8888</p>
+
+    <div class="footer-divider"></div>
+
+    <h3>Follow Us</h3>
+
+    <div class="socials">
+      <a href="../public/contact.html">🌐</a>
+      <a href="../public/contact.html">📘</a>
+      <a href="../public/contact.html">📸</a>
+      <a href="../public/contact.html">💼</a>
+    </div>
+  </div>
+
+  <div class="footer-mini-card">
+    <span>💼</span>
+    <div>
+      <h4>Work With Us</h4>
+      <p>Join our mission to connect Dublin.</p>
+    </div>
+    <a href="../public/careers.html">→</a>
+  </div>
+
+  <div class="footer-mini-card">
+    <span>❓</span>
+    <div>
+      <h4>Need Help?</h4>
+      <p>Our support team is here for you.</p>
+    </div>
+    <a href="../public/help.html">→</a>
+  </div>
+
+  <div class="footer-mini-card">
+    <span>👥</span>
+    <div>
+      <h4>Get Started</h4>
+      <p>Create your account in minutes.</p>
+    </div>
+    <a href="../worker/login.html">→</a>
+  </div>
+
+</section>
+
+<footer>
+
+  <h3>GetYourShift.</h3>
+
+  <p>Dublin's modern shift management platform.</p>
+
+</footer>
+
+<script src="../shared/app.js"></script>
+
+</body>
+
+</html>

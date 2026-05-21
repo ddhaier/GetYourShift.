@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Company Review - GetYourShift</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body onload="loadCompanyReview()">
+
+<header>
+  <div class="logo">GetYourShift<span>.</span></div>
+  <nav>
+    <a href="../public/index.html">Home</a>
+    <a href="../company/payroll.html">Company Statement</a>
+    <a href="../public/shifts.html">Find Shifts</a>
+  </nav>
+</header>
+
+<main class="workflow-page">
+  <section class="workflow-hero">
+    <span class="live-badge review">COMPANY REVIEW</span>
+    <h1>Review worker applications before confirming a shift.</h1>
+    <p>Companies can check reputation, completed shifts and application details before accepting or declining a worker.</p>
+  </section>
+
+
+  <section class="workflow-panel full">
+    <h2>Your posted shifts</h2>
+    <p class="empty-state">Only your company can see this shift status area.</p>
+    <div id="companyShiftStatusList"></div>
+  </section>
+
+  <section class="workflow-panel full">
+    <h2>Incoming applications</h2>
+    <div id="companyReviewList"></div>
+  </section>
+</main>
+
+<script src="../shared/app.js"></script>
+<script src="./company.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Worker Dashboard | GetYourShift</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+</head>
+
+<body onload="protectWorkerPage();">
+
+<header class="navbar">
+<a href="../public/index.html" class="logo">GetYourShift<span>.</span></a>
+<nav>
+<a href="../public/shifts.html">Find Shifts</a>
+<a href="#" onclick="logout()">Logout</a>
+</nav>
+</header>
+
+<section class="dashboard-hero">
+
+<div>
+<div class="small-tag">WORKER DASHBOARD</div>
+
+<h1>
+Your Shift
+<span>Control Centre.</span>
+</h1>
+
+<p>
+Apply for shifts, track your applications, and manage your worker profile.
+</p>
+</div>
+
+<div class="dashboard-status-card">
+<span class="live-dot"></span>
+<h3>Worker Access Active</h3>
+<p>You are logged in as a worker.</p>
+</div>
+
+</section>
+
+<section class="dashboard-metrics">
+
+<div class="metric-card">
+<p>Available Shifts</p>
+<h2>50+</h2>
+<span>Across Dublin</span>
+</div>
+
+<div class="metric-card">
+<p>Applications</p>
+<h2>Active</h2>
+<span>Stored locally</span>
+</div>
+
+<div class="metric-card">
+<p>Average Pay</p>
+<h2>€16.80</h2>
+<span>Per hour</span>
+</div>
+
+</section>
+
+<section class="dashboard-main-grid">
+
+<div class="dashboard-panel">
+<h2>Worker Actions</h2>
+
+<div class="quick-actions">
+<a href="../public/shifts.html">🔍 Browse Shifts</a>
+<a href="../public/contact.html">📞 Contact Support</a>
+<a href="#" onclick="logout()">🚪 Logout</a>
+</div>
+</div>
+
+<div class="dashboard-panel">
+<h2>Worker Flow</h2>
+
+<div class="steps-list">
+<div class="step done"><strong>1</strong><p>Create worker profile</p></div>
+<div class="step done"><strong>2</strong><p>Browse available shifts</p></div>
+<div class="step"><strong>3</strong><p>Apply for shift</p></div>
+<div class="step"><strong>4</strong><p>Receive confirmation</p></div>
+</div>
+</div>
+
+</section>
+
+<footer>
+<h3>GetYourShift.</h3>
+<p>Dublin's modern shift management platform.</p>
+</footer>
+
+<script src="../shared/app.js"></script>
+<script src="./worker.js"></script>
+</body>
+</html>
